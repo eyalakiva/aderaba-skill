@@ -1,0 +1,28 @@
+# Aderaba (אדרבא)
+
+> A free, structured 13-step AI mentorship protocol for social entrepreneurs, NGOs, and non-profits, available in English and Hebrew. Created by Eyal Akiva (אייל עקיבא).
+
+Aderaba works inside any standard AI chat (including free or paid Google Gemini, ChatGPT, or Claude) by uploading a single standalone `SKILL.md` file—no coding or paid subscription required. It helps both early-stage social entrepreneurs and established non-profits sharpen their vision, test ideas from multiple complementary perspectives (funding, community, strategy, design, philanthropy, and cultural diplomacy), resolve tensions through a warm facilitator, track breakthroughs in a cumulative Decisions Bank, and produce clear, human-sounding documents for funding campaigns and meetings.
+
+## Key Features
+- **13-Step Guided Protocol:** Moves one step at a time from initial vision and target personas through strategic debates to final deliverables.
+- **Complementary Expert Perspectives:** Surfaces 3–4 non-profit angles per topic, followed by an integrative facilitator who helps reach common ground.
+- **Free-Tier Friendly:** Includes built-in mileage reminders and a one-command `Transfer Card` (`כרטיס מעבר`) to continue long sessions in a fresh chat without losing context.
+- **Direct Execution:** Users can type `Execute Now` (`בצע עכשיו`) to generate executive summaries, pitch outlines, or grant drafts directly in the chat.
+
+## Landing Page & Downloads
+- [Landing Page (English & Hebrew)](https://eyalakiva.github.io/aderaba-skill/): Main user-friendly page with one-click downloads and copyable opening lines.
+- [Direct Download — English Skill (`aderaba-en-SKILL.md`)](https://github.com/eyalakiva/aderaba-skill/releases/latest/download/aderaba-en-SKILL.md): Always points to the latest English release.
+- [Direct Download — Hebrew Skill (`aderaba-he-SKILL.md`)](https://github.com/eyalakiva/aderaba-skill/releases/latest/download/aderaba-he-SKILL.md): Always points to the latest Hebrew release.
+
+## Documentation & Source
+- [GitHub Repository](https://github.com/eyalakiva/aderaba-skill): Full repository, source `SKILL.md` files, and release history.
+- [Non-Technical Guide (English)](https://github.com/eyalakiva/aderaba-skill/blob/main/docs/en-non-technical.md): Step-by-step instructions for beginners.
+- [Non-Technical Guide (Hebrew)](https://github.com/eyalakiva/aderaba-skill/blob/main/docs/he-non-technical.md): מדריך פשוט צעד אחר צעד בעברית.
+- [Technical Guide (English)](https://github.com/eyalakiva/aderaba-skill/blob/main/docs/en-technical.md): Agent Skill installation and architecture notes.
+- [Technical Guide (Hebrew)](https://github.com/eyalakiva/aderaba-skill/blob/main/docs/he-technical.md): מדריך טכני למשתמשי סקילים ו-GitHub.
+
+## License & Contact
+- **Creator:** Eyal Akiva (אייל עקיבא) — https://github.com/eyalakiva
+- **License:** CC BY-NC-ND 4.0 (free to download and use as-is for non-commercial social impact work with attribution).
+- **Organizational / Commercial Permissions:** Open-door policy via [GitHub Issues](https://github.com/eyalakiva/aderaba-skill/issues).

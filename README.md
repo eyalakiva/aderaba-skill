@@ -1,6 +1,7 @@
 <p align="center">
   <img src="aderaba-icon.gif" alt="Aderaba (אַדְּרַבָּא)" width="76" />
 </p>
+
 **עברית אחרי אנגלית** | [למעבר ישיר לגרסה העברית](#אדרבא-מנטור-ai-רב-קולי-ליזמות-חברתית-ומלכרים)
 
 # Aderaba (אדרבא) — Multi-Persona AI Mentor for Social Entrepreneurship & Non-Profits
